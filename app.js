@@ -112,7 +112,7 @@ function endGame() {
   resultCount.textContent = count;
   resultReaction.textContent = reaction(count);
   resultCps.textContent = (count / DURATION).toFixed(1) + " 回/秒";
-  resultBest.textContent = isNew ? `🏆 最高記録更新！ ${best} 回` : `最高記録: ${best} 回`;
+  resultBest.textContent = isNew ? `最高記録更新！ ${best} 回` : `最高記録: ${best} 回`;
   resultBest.classList.toggle("is-new", isNew);
 
   bestScoreEl.textContent = best;
